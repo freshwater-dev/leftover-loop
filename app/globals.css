@@ -1,0 +1,165 @@
+:root {
+  --bg: #f6f1e8;
+  --panel: #fffdf9;
+  --ink: #1d292c;
+  --muted: #5a676c;
+  --line: #e7dbc7;
+  --accent: #d35c3f;
+  --accent-ink: #ffffff;
+  --ok: #157648;
+  --warn: #b25b24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top left, #fff5d8, transparent 30%), var(--bg);
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(1100px, 94vw);
+  margin: 1rem auto 2rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid-2 {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+p.subtle {
+  color: var(--muted);
+}
+
+form {
+  display: grid;
+  gap: 0.7rem;
+}
+
+input,
+textarea,
+select,
+button {
+  width: 100%;
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #d2c0a7;
+  background: #fffefb;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 0.6rem 0.75rem;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e8e0d4;
+  color: var(--ink);
+}
+
+button.warn {
+  background: var(--warn);
+}
+
+.inline {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: #fde0d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.list li {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: #fff;
+}
+
+.good {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+p.warn,
+span.warn,
+div.warn {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 900px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
